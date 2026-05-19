@@ -40,7 +40,7 @@
     "dynamicBindingPathList": [],
     "name": "Api1",
     "pageId": "Page1",
-    "runBehaviour": "AUTOMATIC",
+    "runBehaviour": "MANUAL",
     "userSetOnLoad": false
   }
 }
